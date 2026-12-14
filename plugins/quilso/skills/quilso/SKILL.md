@@ -12,8 +12,9 @@ design; Quilso checks, renders and stores it. Every tool is on the Quilso connec
 
 1. **Read the format once per conversation:** `get_design_spec`. It explains Quilso JSON (one node tree per page) and
    HTML. Don't read it again for each design.
-2. **Plan:** `plan_design` with the user's brief, in their own words. It returns the format real brands use for this
-   job, a palette, fonts and a type scale. Follow it unless the user asked for something else.
+2. **Plan:** `plan_design` with the user's brief, in their own words. It returns the canvas sizes for the format and
+   the layouts that work for it, with how much copy each part holds. Pass `brand` to also get the brand's colours and
+   type, contrast-checked. Follow it unless the user asked for something else.
 3. **Write the whole design in one go:** finished copy, real images, every page. Not a draft to fill in later.
 4. **Check:** `verify_design`. Fix what it reports, then check again. Never render a design that failed the check.
 5. **Render:**
