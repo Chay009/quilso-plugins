@@ -1,0 +1,12 @@
+{
+	"name": "quilso",
+	"description": "Quilso's plugins: on-brand visuals made by your AI.",
+	"owner": { "name": "Quilso" },
+	"plugins": [
+		{
+			"name": "quilso",
+			"source": "./plugins/quilso",
+			"description": "On-brand images, carousels, documents and animated graphics, with skills for the design loop, posts, carousels and brand kits."
+		}
+	]
+}

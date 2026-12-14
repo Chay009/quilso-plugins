@@ -1,0 +1,11 @@
+{
+	"name": "quilso",
+	"plugins": [
+		{
+			"name": "quilso",
+			"source": { "source": "local", "path": "./plugins/quilso" },
+			"policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+			"category": "Productivity"
+		}
+	]
+}

@@ -1,0 +1,40 @@
+{
+	"name": "quilso",
+	"version": "0.1.0",
+	"description": "On-brand images, carousels, documents and animated graphics from your AI: social posts, ads, thumbnails, OG images and more, rendered with your brand kit.",
+	"author": {
+		"name": "Quilso"
+	},
+	"homepage": "https://staging.quilso.com",
+	"repository": "https://github.com/Chay009/quilso-plugins",
+	"keywords": ["design", "images", "social media", "brand", "pdf", "templates"],
+	"skills": "./skills/",
+	"mcpServers": "./.mcp.json",
+	"interface": {
+		"displayName": "Quilso",
+		"shortDescription": "On-brand visuals from your AI",
+		"longDescription": "Quilso makes finished, on-brand marketing visuals from a design your assistant writes: social posts, stories, carousels, ads, thumbnails, banners, OG images and documents, as PNG, WebP, JPEG, SVG, PDF or animated GIF and WebP. Scan a company's website for its brand kit, keep your own logos and fonts in the Brand Library, save designs as templates, render hundreds of variants in one batch, and get image links that change per viewer for emails and web pages.",
+		"developerName": "Quilso",
+		"category": "Productivity",
+		"capabilities": [
+			"Design and render images",
+			"Render PDFs and carousels",
+			"Animated GIF and WebP",
+			"Brand kits from a website",
+			"Templates and batch renders",
+			"Dynamic image links"
+		],
+		"defaultPrompt": [
+			"Make an Instagram post announcing our new feature, on our brand",
+			"Turn this blog post into a 5-slide LinkedIn carousel",
+			"Scan our website and set up our brand kit"
+		],
+		"websiteURL": "https://staging.quilso.com",
+		"brandColor": "#111111",
+		"composerIcon": "./assets/icon.png",
+		"logo": "./assets/icon.png",
+		"privacyPolicyURL": "https://staging.quilso.com/privacy",
+		"termsOfServiceURL": "https://staging.quilso.com/terms"
+	},
+	"license": "MIT"
+}

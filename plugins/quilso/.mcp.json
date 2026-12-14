@@ -1,0 +1,19 @@
+{
+	"mcpServers": {
+		"quilso": {
+			"type": "http",
+			"url": "https://api-staging.quilso.com/mcp",
+			"extensions": {
+				"com.openai": {
+					"auth": {
+						"type": "oauth",
+						"authorizationUrl": "https://api-staging.quilso.com/api/auth/oauth2/authorize",
+						"tokenUrl": "https://api-staging.quilso.com/api/auth/oauth2/token",
+						"registrationUrl": "https://api-staging.quilso.com/api/auth/oauth2/register",
+						"client": { "mode": "dcr" }
+					}
+				}
+			}
+		}
+	}
+}

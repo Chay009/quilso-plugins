@@ -1,0 +1,15 @@
+{
+	"name": "quilso",
+	"displayName": "Quilso",
+	"version": "0.1.0",
+	"description": "On-brand images, carousels, documents and animated graphics from your AI: social posts, ads, thumbnails, OG images and more, rendered with your brand kit.",
+	"author": {
+		"name": "Quilso"
+	},
+	"homepage": "https://staging.quilso.com",
+	"repository": "https://github.com/Chay009/quilso-plugins",
+	"keywords": ["design", "images", "social media", "brand", "pdf", "templates"],
+	"license": "MIT",
+	"privacyPolicyUrl": "https://staging.quilso.com/privacy",
+	"termsOfServiceUrl": "https://staging.quilso.com/terms"
+}
